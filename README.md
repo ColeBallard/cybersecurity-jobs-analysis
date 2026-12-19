@@ -1,3 +1,5 @@
+> **Archived:** This repository is archived and no longer actively maintained.
+
 # Cybersecurity Jobs Analysis
 
 ## Description
@@ -7,29 +9,6 @@ Project which aims to analyze cybersecurity job data in the United States. Proje
 ## Scrape
 
 All of the data was scraped from Indeed on 09/22/2022 at 3pm EST.
-
-Here are the steps to replicate the scrape.
-
-1. Clone the repository.
-
-```shell
-git clone https://github.com/ColeBallard/cybersecurity-jobs-analysis
-```
-
-2. Install the latest version of python. [Downloads.](https://www.python.org/downloads/)
-
-3. Install dependencies (depends on your version of pip).
-
-```shell
-pip install beautifulsoup4
-pip install requests
-```
-
-4. Run the python file.
-
-```shell
-python YourFileLocation/cybersecurity-jobs-analysis/scrape/scrape.py
-```
 
 ## Data Guide
 
